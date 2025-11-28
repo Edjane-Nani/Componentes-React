@@ -1,22 +1,23 @@
+
+
+   
 const Navbar = () => {
   return (
     <div>
       <ul>
         <li>
-          <button>1</button>
+          <button>Home</button>
         </li>
         <li>
-          <button>2</button>
+          <button>About-me</button>
         </li>
         <li>
-          <button>3</button>
+          <button>Contact</button>
         </li>
         <li>
-          <button>4</button>
-        </li>
-        <li>
-          <button>5</button>
-        </li>
+          <button>Address</button>
+          </li>
+      
       </ul>
     </div>
   );
